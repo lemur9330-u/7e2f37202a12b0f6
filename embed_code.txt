@@ -1,0 +1,5 @@
+Video URL:
+https://lemur9330-u.github.io/player/?list=https://raw.githubusercontent.com/lemur9330-u/7e2f37202a12b0f6/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://lemur9330-u.github.io/player/?list=https://raw.githubusercontent.com/lemur9330-u/7e2f37202a12b0f6/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
